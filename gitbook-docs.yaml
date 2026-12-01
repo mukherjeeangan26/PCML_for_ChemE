@@ -5,7 +5,7 @@ site:
     - type: space
       key: pcml-book
       title: Physics-Constrained ML for Chemical Engineers
-      path: /
+      path: undefined
       default: true
       content:
         directory: ./
