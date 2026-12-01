@@ -53,5 +53,5 @@ listed under [References](references.md).
 
 ## Acknowledgements
 
-The research summarized here was carried out in collaboration with Debangsu Bhattacharyya (West Virginia University)
-and Victor M. Zavala (University of Wisconsin-Madison).
+The research summarized here was carried out in collaboration with Prof. Debangsu Bhattacharyya (West Virginia University)
+and Prof. Victor M. Zavala (University of Wisconsin-Madison).
