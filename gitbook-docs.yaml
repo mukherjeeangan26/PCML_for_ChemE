@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Physics-Constrained Machine Learning for Chemical Engineers
+  structure:
+    - type: space
+      key: pcml-book
+      title: Physics-Constrained ML for Chemical Engineers
+      path: /
+      default: true
+      content:
+        directory: ./
+        language: en
