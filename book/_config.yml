@@ -1,0 +1,48 @@
+title: "Physics-Constrained Machine Learning for Chemical Engineers"
+author: Angan Mukherjee
+copyright: "2026"
+logo: figures/logo.svg
+only_build_toc_files: true
+exclude_patterns: ["_build", "**.ipynb_checkpoints"]
+
+# Notebooks are stored with their outputs; the book is built without re-running them
+# (several notebooks need the Ipopt solver). Run them yourself locally or on Colab.
+execute:
+  execute_notebooks: "off"
+
+repository:
+  url: https://github.com/mukherjeeangan26/PCML_for_ChemE
+  path_to_book: book
+  branch: main
+
+html:
+  use_repository_button: true
+  use_issues_button: true
+  use_download_button: true
+  home_page_in_navbar: false
+  extra_footer: |
+    <p>Code examples are short proof-of-concept implementations for teaching.</p>
+
+launch_buttons:
+  notebook_interface: classic
+  colab_url: "https://colab.research.google.com"
+
+bibtex_bibfiles:
+  - references.bib
+
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - dollarmath
+    - colon_fence
+    - deflist
+    - html_image
+    - substitution
+
+sphinx:
+  config:
+    bibtex_reference_style: author_year
+    bibtex_default_style: plain
+    html_show_copyright: true
+    myst_heading_anchors: 3
+    suppress_warnings: ["mystnb.unknown_mime_type", "myst.header"]
