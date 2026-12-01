@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Physics-Constrained Machine Learning for Chemical Engineers
+  title: PCML for Chemical Engineers
   structure:
     - type: space
       key: pcml-book
