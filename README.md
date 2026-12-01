@@ -5,8 +5,6 @@ Department of Chemical and Biological Engineering, University of Wisconsin-Madis
 
 [![Read the book](https://img.shields.io/badge/Read%20the%20book-GitBook-0f4c5c?style=for-the-badge&logo=gitbook&logoColor=white)](https://anganmukherjee.gitbook.io/pcml_for_chemical_engineers/)
 
-📖 **Read the book online: https://anganmukherjee.gitbook.io/pcml_for_chemical_engineers/**
-
 This book is a starting point for engineers and researchers who want to learn **physics-constrained machine learning
 (PCML)**: how to build machine-learning models whose predictions *exactly* satisfy the conservation laws and
 thermodynamic relations that chemical engineers rely on. It moves step by step from the motivation, through soft and
