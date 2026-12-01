@@ -1,0 +1,10 @@
+# Building the book
+jupyter-book>=1.0,<2
+sphinxcontrib-bibtex
+# Running the notebooks
+numpy
+scipy
+matplotlib
+jax[cpu]
+pyomo
+# Ipopt solver: `conda install -c conda-forge ipopt`, or `pip install idaes-pse && idaes get-extensions`
